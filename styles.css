@@ -539,9 +539,7 @@ img {
 .post-feed {
   display: grid;
   gap: 16px;
-  justify-items: center;
-  max-width: 560px;
-  max-height: 640px;
+  max-height: 860px;
   overflow-y: auto;
   padding: 12px;
   border-radius: var(--radius);
@@ -551,8 +549,7 @@ img {
 
 .post-feed iframe {
   width: 100%;
-  max-width: 504px;
-  height: 600px;
+  height: 800px;
   border: 0;
   background: #fff;
 }
