@@ -481,16 +481,23 @@ img {
   box-shadow: var(--shadow);
 }
 
-.contact-link {
-  display: block;
-  margin: 0 0 12px;
-  color: var(--ink);
-  transition: color 0.2s ease;
+.icon-link {
+  display: inline-flex;
+  padding: 10px;
+  border-radius: 14px;
+  color: #0a66c2;
+  transition: transform 0.2s ease, background 0.2s ease;
 }
 
-.contact-link:hover {
-  color: var(--accent-strong);
-  text-decoration: underline;
+.icon-link svg {
+  width: 40px;
+  height: 40px;
+  fill: currentColor;
+}
+
+.icon-link:hover {
+  background: rgba(10, 102, 194, 0.1);
+  transform: translateY(-2px);
 }
 
 .entry-links {
