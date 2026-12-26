@@ -516,6 +516,19 @@ img {
   color: var(--accent);
 }
 
+.video-embed {
+  margin-top: 14px;
+  max-width: 560px;
+}
+
+.video-embed iframe {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border: 0;
+  border-radius: var(--radius);
+}
+
 .contact-title {
   font-weight: 600;
   margin: 0 0 12px;
